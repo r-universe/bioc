@@ -6490,6 +6490,9 @@
 	path = harbChIP
 	url = https://github.com/bioc/harbChIP
 	type = data
+[submodule "hcocena"]
+	path = hcocena
+	url = https://github.com/bioc/hcocena
 [submodule "hdxmsqc"]
 	path = hdxmsqc
 	url = https://github.com/bioc/hdxmsqc
