@@ -5365,6 +5365,9 @@
 [submodule "condiments"]
 	path = condiments
 	url = https://github.com/bioc/condiments
+[submodule "conformeR"]
+	path = conformeR
+	url = https://github.com/bioc/conformeR
 [submodule "consICA"]
 	path = consICA
 	url = https://github.com/bioc/consICA
@@ -6875,6 +6878,9 @@
 [submodule "looking4clusters"]
 	path = looking4clusters
 	url = https://github.com/bioc/looking4clusters
+[submodule "loopQTL"]
+	path = loopQTL
+	url = https://github.com/bioc/loopQTL
 [submodule "lpNet"]
 	path = lpNet
 	url = https://github.com/bioc/lpNet
@@ -8774,6 +8780,9 @@
 	path = spatialLIBD
 	url = https://github.com/bioc/spatialLIBD
 	type = data
+[submodule "spatialLagGLM"]
+	path = spatialLagGLM
+	url = https://github.com/bioc/spatialLagGLM
 [submodule "spatialSimGP"]
 	path = spatialSimGP
 	url = https://github.com/bioc/spatialSimGP
