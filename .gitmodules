@@ -292,9 +292,6 @@
 [submodule "BadRegionFinder"]
 	path = BadRegionFinder
 	url = https://github.com/bioc/BadRegionFinder
-[submodule "BamScale"]
-	path = BamScale
-	url = https://github.com/bioc/BamScale
 [submodule "BamScaleR"]
 	path = BamScaleR
 	url = https://github.com/bioc/BamScaleR
