@@ -4433,6 +4433,9 @@
 [submodule "TurboNorm"]
 	path = TurboNorm
 	url = https://github.com/bioc/TurboNorm
+[submodule "Tweedieverse"]
+	path = Tweedieverse
+	url = https://github.com/bioc/Tweedieverse
 [submodule "UCSC.utils"]
 	path = UCSC.utils
 	url = https://github.com/bioc/UCSC.utils
@@ -5167,6 +5170,9 @@
 [submodule "cellmigRation"]
 	path = cellmigRation
 	url = https://github.com/bioc/cellmigRation
+[submodule "cellpaintr"]
+	path = cellpaintr
+	url = https://github.com/bioc/cellpaintr
 [submodule "cellscape"]
 	path = cellscape
 	url = https://github.com/bioc/cellscape
