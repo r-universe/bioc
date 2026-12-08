@@ -2698,6 +2698,9 @@
 [submodule "MiRaGE"]
 	path = MiRaGE
 	url = https://github.com/bioc/MiRaGE
+[submodule "MicroBioMeta"]
+	path = MicroBioMeta
+	url = https://github.com/bioc/MicroBioMeta
 [submodule "MicrobiomeBenchmarkData"]
 	path = MicrobiomeBenchmarkData
 	url = https://github.com/bioc/MicrobiomeBenchmarkData
