@@ -4054,6 +4054,9 @@
 [submodule "SpNeigh"]
 	path = SpNeigh
 	url = https://github.com/bioc/SpNeigh
+[submodule "SpaMTP"]
+	path = SpaMTP
+	url = https://github.com/bioc/SpaMTP
 [submodule "SpaMTPData"]
 	path = SpaMTPData
 	url = https://github.com/bioc/SpaMTPData
@@ -4429,6 +4432,9 @@
 [submodule "Trendy"]
 	path = Trendy
 	url = https://github.com/bioc/Trendy
+[submodule "TriGer"]
+	path = TriGer
+	url = https://github.com/bioc/TriGer
 [submodule "TumourMethData"]
 	path = TumourMethData
 	url = https://github.com/bioc/TumourMethData
@@ -6881,6 +6887,9 @@
 [submodule "logicFS"]
 	path = logicFS
 	url = https://github.com/bioc/logicFS
+[submodule "looOmics"]
+	path = looOmics
+	url = https://github.com/bioc/looOmics
 [submodule "looking4clusters"]
 	path = looking4clusters
 	url = https://github.com/bioc/looking4clusters
@@ -8360,6 +8369,9 @@
 [submodule "scGPS"]
 	path = scGPS
 	url = https://github.com/bioc/scGPS
+[submodule "scGenePanel"]
+	path = scGenePanel
+	url = https://github.com/bioc/scGenePanel
 [submodule "scGraphVerse"]
 	path = scGraphVerse
 	url = https://github.com/bioc/scGraphVerse
