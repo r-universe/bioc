@@ -4442,6 +4442,9 @@
 [submodule "TurboNorm"]
 	path = TurboNorm
 	url = https://github.com/bioc/TurboNorm
+[submodule "TweedSpot"]
+	path = TweedSpot
+	url = https://github.com/bioc/TweedSpot
 [submodule "Tweedieverse"]
 	path = Tweedieverse
 	url = https://github.com/bioc/Tweedieverse
