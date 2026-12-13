@@ -3750,6 +3750,9 @@
 [submodule "S4Vectors"]
 	path = S4Vectors
 	url = https://github.com/bioc/S4Vectors
+[submodule "SACAT"]
+	path = SACAT
+	url = https://github.com/bioc/SACAT
 [submodule "SAIGEgds"]
 	path = SAIGEgds
 	url = https://github.com/bioc/SAIGEgds
@@ -7158,6 +7161,9 @@
 [submodule "miRBaseConverter"]
 	path = miRBaseConverter
 	url = https://github.com/bioc/miRBaseConverter
+[submodule "miREA"]
+	path = miREA
+	url = https://github.com/bioc/miREA
 [submodule "miRLAB"]
 	path = miRLAB
 	url = https://github.com/bioc/miRLAB
