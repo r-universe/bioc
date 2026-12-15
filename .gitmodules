@@ -969,6 +969,9 @@
 [submodule "CyTOFpower"]
 	path = CyTOFpower
 	url = https://github.com/bioc/CyTOFpower
+[submodule "CycleMix"]
+	path = CycleMix
+	url = https://github.com/bioc/CycleMix
 [submodule "CytoDx"]
 	path = CytoDx
 	url = https://github.com/bioc/CytoDx
