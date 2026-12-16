@@ -5132,6 +5132,9 @@
 [submodule "carnation"]
 	path = carnation
 	url = https://github.com/bioc/carnation
+[submodule "cascadeR"]
+	path = cascadeR
+	url = https://github.com/bioc/cascadeR
 [submodule "casper"]
 	path = casper
 	url = https://github.com/bioc/casper
