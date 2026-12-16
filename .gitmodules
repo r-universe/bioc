@@ -5035,6 +5035,9 @@
 [submodule "borealis"]
 	path = borealis
 	url = https://github.com/bioc/borealis
+[submodule "bppg"]
+	path = bppg
+	url = https://github.com/bioc/bppg
 [submodule "branchpointer"]
 	path = branchpointer
 	url = https://github.com/bioc/branchpointer
