@@ -6292,6 +6292,9 @@
 [submodule "geneRxCluster"]
 	path = geneRxCluster
 	url = https://github.com/bioc/geneRxCluster
+[submodule "geneSetSimplifyR"]
+	path = geneSetSimplifyR
+	url = https://github.com/bioc/geneSetSimplifyR
 [submodule "genefilter"]
 	path = genefilter
 	url = https://github.com/bioc/genefilter
