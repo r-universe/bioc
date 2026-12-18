@@ -697,6 +697,9 @@
 [submodule "CPSM"]
 	path = CPSM
 	url = https://github.com/bioc/CPSM
+[submodule "CPTACdata"]
+	path = CPTACdata
+	url = https://github.com/bioc/CPTACdata
 [submodule "CRCL18"]
 	path = CRCL18
 	url = https://github.com/bioc/CRCL18
