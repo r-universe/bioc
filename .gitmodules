@@ -7148,6 +7148,9 @@
 [submodule "methylTFR"]
 	path = methylTFR
 	url = https://github.com/bioc/methylTFR
+[submodule "methylVCF"]
+	path = methylVCF
+	url = https://github.com/bioc/methylVCF
 [submodule "methylationArrayAnalysis"]
 	path = methylationArrayAnalysis
 	url = https://github.com/bioc/methylationArrayAnalysis
