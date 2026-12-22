@@ -6313,6 +6313,9 @@
 [submodule "generegulation"]
 	path = generegulation
 	url = https://github.com/bioc/generegulation
+[submodule "geneticumap"]
+	path = geneticumap
+	url = https://github.com/bioc/geneticumap
 [submodule "genomation"]
 	path = genomation
 	url = https://github.com/bioc/genomation
@@ -6590,6 +6593,9 @@
 [submodule "hpar"]
 	path = hpar
 	url = https://github.com/bioc/hpar
+[submodule "huGSVspliceR"]
+	path = huGSVspliceR
+	url = https://github.com/bioc/huGSVspliceR
 [submodule "humanHippocampus2024"]
 	path = humanHippocampus2024
 	url = https://github.com/bioc/humanHippocampus2024
